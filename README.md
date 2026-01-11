@@ -31,25 +31,26 @@ It validates user inputs in real time using **Regex and JavaScript logic** and p
 
 ## 🛠 Tech Stack
 
-- HTML5  
-- CSS3  
+- HTML5
+- CSS3
 - JavaScript (ES6)
 
 ---
+
 ## 📸 Preview
 
 **Invalid phone number & Terms not accepted**
+
 ![Invalid phone and checkbox](Screenshots/incorrect_phone&notCheckedbox.png)
 
 **Invalid email format**
+
 ![Invalid email](Screenshots/invalid_email.png)
 
 **Weak password**
+
 ![Invalid password](Screenshots/invalid_password.png)
 
 **Password mismatch**
+
 ![Password mismatch](Screenshots/password_mismatch.png)
-
-
-
-
