@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form-validation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form id="signupForm">
+      <h2 id="heading">Create Account</h2>
+      <input type="text" id="name" placeholder="Full Name" />
+      <small class="error"></small>
+      <input type="email" id="email" placeholder="Email" />
+      <small class="error"></small>
+      <input type="password" id="password" placeholder="Password" />
+      <small class="error"></small>
+      <input
+        type="password"
+        id="confirmPassword"
+        placeholder="Confirm Password"
+      />
+      <small class="error"></small>
+      <input type="text" id="phone" placeholder="Phone Number" />
+      <small class="error"></small>
+
+      <div class="form-group checkbox">
+        <label>
+          <input type="checkbox" id="terms" />
+          I agree to terms & conditions
+        </label>
+      </div>
+
+      <small class="error"></small>
+      <button type="submit">Register</button>
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>
